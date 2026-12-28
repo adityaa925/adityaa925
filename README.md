@@ -12,7 +12,7 @@ Second-year B.Tech CSE student (batch 2029) at JMIT, Kurukshetra University. I b
 
 - 🔭 **Now:** fixing correctness bugs in QuTiP
 - 🌱 **Interests:** shortest-path algorithms, algorithm analysis, efficient data structures
-- 🎯 **Next:** preparing for GSoC 2027. I use AI tools and say so in my contributions.
+- 🎯 **Next:** preparing for GSoC 2027. 
 
 ## 🌍 Open Source
 - [qutip#3224](https://github.com/qutip/qutip/pull/3224): `spin_state` now raises `ValueError` for an invalid `m`, with tests
