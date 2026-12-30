@@ -16,7 +16,7 @@
 
 Second-year B.Tech CSE student (batch 2025–2029) at **JMIT (Seth Jai Parkash Mukand Lal Institute of Engineering and Technology)**, Kurukshetra University. I build with C++ and Python, and I like measuring how algorithms behave instead of only reading about them.
 
-- 🔭 **Now:** fixing correctness bugs in [QuTiP](https://github.com/qutip/qutip)
+- 🔭 **Now:** fixing correctness bugs in [QuTiP](https://github.com/qutip/qutip) and [Matplotlib](https://github.com/matplotlib/matplotlib)
 - 🌱 **Interests:** shortest-path algorithms (BFS, Dijkstra, A*), algorithm analysis, efficient data structures
 - 🎯 **Next:** preparing for GSoC 2027
 - 🔎 **Looking for:** a summer research internship in algorithms and related areas
@@ -25,6 +25,7 @@ Second-year B.Tech CSE student (batch 2025–2029) at **JMIT (Seth Jai Parkash M
 
 | Pull request | Contribution |
 |---|---|
+| [matplotlib#32862](https://github.com/matplotlib/matplotlib/pull/32862) | Fix for `contourf` auto levels not covering the data minimum *(open)* |
 | [qutip#3224](https://github.com/qutip/qutip/pull/3224) | `spin_state` now raises `ValueError` for an invalid `m`, with tests |
 | [qutip#3219](https://github.com/qutip/qutip/pull/3219) | Numerically safer thermal Floquet calculation using `expm1` |
 
