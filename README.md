@@ -23,11 +23,16 @@ Second-year B.Tech CSE student (batch 2025–2029) at **JMIT (Seth Jai Parkash M
 
 ## 🌍 Open Source
 
+**6 pull requests** across QuTiP and Matplotlib, all currently open.
+
 | Pull request | Contribution |
 |---|---|
-| [matplotlib#32862](https://github.com/matplotlib/matplotlib/pull/32862) | Fix for `contourf` auto levels not covering the data minimum *(open)* |
+| [qutip#3251](https://github.com/qutip/qutip/pull/3251) | Tests for `continuous_variables` and a fix to the operator order in its docstring |
+| [qutip#3244](https://github.com/qutip/qutip/pull/3244) | Fix for ESPRIT missing delayed peaks in correlation functions |
+| [qutip#3233](https://github.com/qutip/qutip/pull/3233) | Fix for spectrum `pi`/`solve` solvers at zero frequency |
 | [qutip#3224](https://github.com/qutip/qutip/pull/3224) | `spin_state` now raises `ValueError` for an invalid `m`, with tests |
 | [qutip#3219](https://github.com/qutip/qutip/pull/3219) | Numerically safer thermal Floquet calculation using `expm1` |
+| [matplotlib#32862](https://github.com/matplotlib/matplotlib/pull/32862) | Fix for `contourf` auto levels not covering the data minimum |
 
 ## 🚀 Projects
 
